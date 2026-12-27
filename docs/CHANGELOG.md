@@ -1,3 +1,9 @@
+## [2.0.1](https://github.com/imgarylai/use-country-list-zh/compare/v2.0.0...v2.0.1) (2026-12-27)
+
+### Bug Fixes
+
+- **data:** add the five missing ISO 3166-1 areas ([#167](https://github.com/imgarylai/use-country-list-zh/issues/167)) ([d276cb9](https://github.com/imgarylai/use-country-list-zh/commit/d276cb984d63a9852a4663631356c511156ef958))
+
 # [2.0.0](https://github.com/imgarylai/use-country-list-zh/compare/v1.1.11...v2.0.0) (2026-08-18)
 
 ### Bug Fixes
