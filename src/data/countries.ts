@@ -5,6 +5,12 @@ import type { Country } from '../types';
  * Based on ISO 3166-1 alpha-2 codes
  */
 export const countries: Country[] = [
+  {
+    code: 'AX',
+    nameZh: '奧蘭群島',
+    nameEn: 'Åland Islands',
+    flag: '🇦🇽',
+  },
   { code: 'AF', nameZh: '阿富汗', nameEn: 'Afghanistan', flag: '🇦🇫' },
   { code: 'AL', nameZh: '阿爾巴尼亞', nameEn: 'Albania', flag: '🇦🇱' },
   { code: 'DZ', nameZh: '阿爾及利亞', nameEn: 'Algeria', flag: '🇩🇿' },
@@ -37,12 +43,24 @@ export const countries: Country[] = [
   { code: 'BT', nameZh: '不丹', nameEn: 'Bhutan', flag: '🇧🇹' },
   { code: 'BO', nameZh: '玻利維亞', nameEn: 'Bolivia', flag: '🇧🇴' },
   {
+    code: 'BQ',
+    nameZh: '荷屬加勒比區',
+    nameEn: 'Bonaire, Sint Eustatius and Saba',
+    flag: '🇧🇶',
+  },
+  {
     code: 'BA',
     nameZh: '波士尼亞與赫塞哥維納',
     nameEn: 'Bosnia and Herzegovina',
     flag: '🇧🇦',
   },
   { code: 'BW', nameZh: '波札那', nameEn: 'Botswana', flag: '🇧🇼' },
+  {
+    code: 'BV',
+    nameZh: '布威島',
+    nameEn: 'Bouvet Island',
+    flag: '🇧🇻',
+  },
   { code: 'BR', nameZh: '巴西', nameEn: 'Brazil', flag: '🇧🇷' },
   {
     code: 'IO',
@@ -110,6 +128,12 @@ export const countries: Country[] = [
     nameZh: '法屬玻里尼西亞',
     nameEn: 'French Polynesia',
     flag: '🇵🇫',
+  },
+  {
+    code: 'TF',
+    nameZh: '法屬南部領地',
+    nameEn: 'French Southern Territories',
+    flag: '🇹🇫',
   },
   { code: 'GA', nameZh: '加彭', nameEn: 'Gabon', flag: '🇬🇦' },
   { code: 'GM', nameZh: '甘比亞', nameEn: 'Gambia', flag: '🇬🇲' },
@@ -329,6 +353,12 @@ export const countries: Country[] = [
   { code: 'UY', nameZh: '烏拉圭', nameEn: 'Uruguay', flag: '🇺🇾' },
   { code: 'UZ', nameZh: '烏茲別克', nameEn: 'Uzbekistan', flag: '🇺🇿' },
   { code: 'VU', nameZh: '萬那杜', nameEn: 'Vanuatu', flag: '🇻🇺' },
+  {
+    code: 'HM',
+    nameZh: '赫德島及麥唐納群島',
+    nameEn: 'Heard Island and McDonald Islands',
+    flag: '🇭🇲',
+  },
   { code: 'VA', nameZh: '梵蒂岡', nameEn: 'Vatican City', flag: '🇻🇦' },
   { code: 'VE', nameZh: '委內瑞拉', nameEn: 'Venezuela', flag: '🇻🇪' },
   { code: 'VN', nameZh: '越南', nameEn: 'Vietnam', flag: '🇻🇳' },

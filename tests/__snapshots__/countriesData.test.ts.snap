@@ -2,6 +2,7 @@
 
 exports[`countries data 國家清單快照 1`] = `
 [
+  "AX 奧蘭群島",
   "AF 阿富汗",
   "AL 阿爾巴尼亞",
   "DZ 阿爾及利亞",
@@ -28,8 +29,10 @@ exports[`countries data 國家清單快照 1`] = `
   "BM 百慕達",
   "BT 不丹",
   "BO 玻利維亞",
+  "BQ 荷屬加勒比區",
   "BA 波士尼亞與赫塞哥維納",
   "BW 波札那",
+  "BV 布威島",
   "BR 巴西",
   "IO 英屬印度洋領地",
   "BN 汶萊",
@@ -78,6 +81,7 @@ exports[`countries data 國家清單快照 1`] = `
   "FR 法國",
   "GF 法屬圭亞那",
   "PF 法屬玻里尼西亞",
+  "TF 法屬南部領地",
   "GA 加彭",
   "GM 甘比亞",
   "GE 喬治亞",
@@ -236,6 +240,7 @@ exports[`countries data 國家清單快照 1`] = `
   "UY 烏拉圭",
   "UZ 烏茲別克",
   "VU 萬那杜",
+  "HM 赫德島及麥唐納群島",
   "VA 梵蒂岡",
   "VE 委內瑞拉",
   "VN 越南",
