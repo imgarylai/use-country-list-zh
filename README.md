@@ -350,6 +350,13 @@ type SortBy = 'zh' | 'en' | 'zhuyin';
 - `"en"` - 依英文名稱字母順序排序
 - `"zhuyin"` - 依注音順序排序
 
+## 相關套件
+
+- [taiwan-validator](https://github.com/imgarylai/taiwan-validator)：驗證身分證字號、統一編號、電話、車牌等號碼
+- [use-tw-zipcode](https://github.com/imgarylai/use-tw-zipcode)：縣市、行政區下拉選單與郵遞區號（React Hook）
+- [taiwan-calendar](https://github.com/imgarylai/taiwan-calendar)：政府辦公日曆：是否上班、計算工作日、假日順延
+- [taiwan-legal-institutions](https://github.com/imgarylai/taiwan-legal-institutions)：法院、檢察署、監獄等機關的名稱、地址與查詢
+
 ## 授權
 
 MIT
